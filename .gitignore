@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Database
+alerts.db
+
+# Logs
+logs/*.log
+logs/docker/
+
+# GeoIP (binary DB)
+geoip/*.mmdb
+
+# Secrets
+src/email_config.py
+
+# OS
+.DS_Store

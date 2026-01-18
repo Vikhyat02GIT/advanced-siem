@@ -1,0 +1,11 @@
+services:
+  siem:
+    build: .
+    container_name: advanced-siem
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./logs:/app/logs
+      - ./geoip:/app/geoip
+      - ./alerts.db:/app/alerts.db
+    restart: unless-stopped
